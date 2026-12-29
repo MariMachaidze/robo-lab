@@ -1,0 +1,10 @@
+# Build output
+build/
+*.o
+*.dSYM/
+
+# Mac files
+.DS_Store
+
+# My personal Claude settings
+.claude/settings.local.json
